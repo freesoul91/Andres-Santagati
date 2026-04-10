@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Preventivi Veloci</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="font-family: Arial; padding:20px;">
+
+  <h2>🧾 Nuovo Preventivo</h2>
+
+  <input id="cliente" placeholder="Nome cliente"><br><br>
+  <input id="lavoro" placeholder="Descrizione lavoro"><br><br>
+  <input id="prezzo" type="number" placeholder="Prezzo €"><br><br>
+
+  <button onclick="genera()">Genera Preventivo</button>
+
+  <h3 id="output"></h3>
+
+  <script>
+    function genera() {
+      let cliente = document.getElementById("cliente").value;
+      let lavoro = document.getElementById("lavoro").value;
+      let prezzo = document.getElementById("prezzo").value;
+
+      document.getElementById("output").innerHTML =
+        `Cliente: ${cliente}<br>Lavoro: ${lavoro}<br>Prezzo: €${prezzo}`;
+    }
+  </script>
+
+</body>
+</html>
